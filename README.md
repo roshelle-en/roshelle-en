@@ -117,10 +117,9 @@ Here are some of the projects and technical work I am documenting:
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshelle-en&show_icons=true&hide=stars,prs,issues,contribs&count_private=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=roshelle-en&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roshelle-en&layout=compact&theme=tokyonight)
-
 ---
 
 ## 📫 Connect With Me
